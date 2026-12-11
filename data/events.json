@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2026-12-08T20:00:35.696Z",
-  "dataAsOf": "2026-12-08T20:00:35.696Z",
+  "generatedAt": "2026-12-11T20:00:52.120Z",
+  "dataAsOf": "2026-12-11T20:00:52.120Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -1359,7 +1359,7 @@
       "resetType": "automatic_global",
       "lifecycle": "confirmed",
       "verificationStatus": "primary_verified",
-      "revision": 8,
+      "revision": 9,
       "announcementAt": "2026-10-25T03:40:04.000Z",
       "expectedAt": "2026-10-25T07:00:00.000Z",
       "confirmedAt": "2026-10-25T06:06:16.000Z",
@@ -1408,12 +1408,11 @@
     {
       "eventId": "reset-2026-10-28-a218829",
       "resetType": "automatic_global",
-      "lifecycle": "confirmed",
+      "lifecycle": "expired_unconfirmed",
       "verificationStatus": "primary_verified",
-      "revision": 7,
+      "revision": 8,
       "announcementAt": "2026-10-28T02:43:38.000Z",
-      "confirmedAt": "2026-10-28T06:29:38.000Z",
-      "lastSupportingEvidenceAt": "2026-10-28T06:29:38.000Z",
+      "lastSupportingEvidenceAt": "2026-10-28T02:43:38.000Z",
       "affectedPlans": [],
       "evidence": [
         {
@@ -1423,14 +1422,6 @@
           "verificationStatus": "primary_verified",
           "sourceUrl": "https://x.com/thsottiaux/status/2115273253711409208",
           "publishedAt": "2026-10-28T02:43:38.000Z"
-        },
-        {
-          "evidenceId": "post-2115330127886463244-automatic_global",
-          "role": "confirmation",
-          "tier": "primary",
-          "verificationStatus": "primary_verified",
-          "sourceUrl": "https://x.com/thsottiaux/status/2115330127886463244",
-          "publishedAt": "2026-10-28T06:29:38.000Z"
         }
       ]
     },
@@ -1469,7 +1460,7 @@
       "resetType": "banked",
       "lifecycle": "expired_unconfirmed",
       "verificationStatus": "primary_verified",
-      "revision": 3,
+      "revision": 4,
       "lastSupportingEvidenceAt": "2026-11-12T21:59:39.000Z",
       "affectedPlans": [],
       "evidence": [
@@ -2132,6 +2123,14 @@
           "verificationStatus": "unverified",
           "sourceUrl": "https://x.com/thsottiaux/status/2118871902366441879",
           "publishedAt": "2026-11-07T01:03:22.000Z"
+        },
+        {
+          "evidenceId": "post-2110595484180214059-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2110595484180214059",
+          "publishedAt": "2026-10-15T04:55:51.000Z"
         }
       ]
     },
