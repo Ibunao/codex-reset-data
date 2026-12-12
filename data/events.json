@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2026-12-11T20:00:52.120Z",
-  "dataAsOf": "2026-12-11T20:00:52.120Z",
+  "generatedAt": "2026-12-12T11:00:57.642Z",
+  "dataAsOf": "2026-12-12T11:00:57.642Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -1581,6 +1581,50 @@
           "verificationStatus": "primary_verified",
           "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043",
           "publishedAt": "2026-12-03T07:47:17.000Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reset-2026-12-12-a215049",
+      "resetType": "automatic_global",
+      "lifecycle": "expired_unconfirmed",
+      "verificationStatus": "primary_verified",
+      "revision": 2,
+      "announcementAt": "2026-12-11T21:00:18.000Z",
+      "expectedAt": "2026-12-12T04:00:00.000Z",
+      "lastSupportingEvidenceAt": "2026-12-11T21:00:18.000Z",
+      "targetDay": "2026-12-12",
+      "affectedPlans": [],
+      "evidence": [
+        {
+          "evidenceId": "post-2131494304573215049-automatic_global",
+          "role": "announcement",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2131494304573215049",
+          "publishedAt": "2026-12-11T21:00:18.000Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reset-2026-12-12-c641488",
+      "resetType": "automatic_global",
+      "lifecycle": "confirmed",
+      "verificationStatus": "primary_verified",
+      "revision": 2,
+      "expectedAt": "2026-12-12T04:00:00.000Z",
+      "confirmedAt": "2026-12-12T04:09:55.000Z",
+      "lastSupportingEvidenceAt": "2026-12-12T04:09:55.000Z",
+      "targetDay": "2026-12-12",
+      "affectedPlans": [],
+      "evidence": [
+        {
+          "evidenceId": "post-2131602423676641488-automatic_global",
+          "role": "confirmation",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2131602423676641488",
+          "publishedAt": "2026-12-12T04:09:55.000Z"
         }
       ]
     }
