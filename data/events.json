@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2026-12-12T11:00:57.642Z",
-  "dataAsOf": "2026-12-12T11:00:57.642Z",
+  "generatedAt": "2026-12-16T01:00:37.478Z",
+  "dataAsOf": "2026-12-16T01:00:37.478Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -1408,13 +1408,22 @@
     {
       "eventId": "reset-2026-10-28-a218829",
       "resetType": "automatic_global",
-      "lifecycle": "expired_unconfirmed",
+      "lifecycle": "confirmed",
       "verificationStatus": "primary_verified",
-      "revision": 8,
-      "announcementAt": "2026-10-28T02:43:38.000Z",
-      "lastSupportingEvidenceAt": "2026-10-28T02:43:38.000Z",
+      "revision": 9,
+      "announcementAt": "2026-10-28T02:42:53.000Z",
+      "confirmedAt": "2026-10-28T06:29:38.000Z",
+      "lastSupportingEvidenceAt": "2026-10-28T06:29:38.000Z",
       "affectedPlans": [],
       "evidence": [
+        {
+          "evidenceId": "post-2115273064481218829-automatic_global",
+          "role": "announcement",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2115273064481218829",
+          "publishedAt": "2026-10-28T02:42:53.000Z"
+        },
         {
           "evidenceId": "post-2115273253711409208-automatic_global",
           "role": "timing_update",
@@ -1422,6 +1431,14 @@
           "verificationStatus": "primary_verified",
           "sourceUrl": "https://x.com/thsottiaux/status/2115273253711409208",
           "publishedAt": "2026-10-28T02:43:38.000Z"
+        },
+        {
+          "evidenceId": "post-2115330127886463244-automatic_global",
+          "role": "confirmation",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2115330127886463244",
+          "publishedAt": "2026-10-28T06:29:38.000Z"
         }
       ]
     },
