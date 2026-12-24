@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2026-12-24T02:01:04.679Z",
-  "dataAsOf": "2026-12-24T02:01:04.679Z",
+  "generatedAt": "2026-12-24T10:00:05.545Z",
+  "dataAsOf": "2026-12-24T10:00:05.545Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -2347,20 +2347,36 @@
       ]
     },
     {
-      "signalId": "possible-source-2135894450614550969-automatic_global",
-      "resetType": "automatic_global",
+      "signalId": "possible-source-2135894450614550969-unknown",
+      "resetType": "unknown",
       "lifecycle": "possible",
-      "verificationStatus": "primary_verified",
+      "verificationStatus": "unverified",
       "expiresAt": "2026-12-25T00:24:54.000Z",
       "lastSupportingEvidenceAt": "2026-12-24T00:24:54.000Z",
       "evidence": [
         {
-          "evidenceId": "post-2135894450614550969-automatic_global",
+          "evidenceId": "post-2135894450614550969-unknown",
           "role": "signal",
           "tier": "primary",
-          "verificationStatus": "primary_verified",
+          "verificationStatus": "unverified",
           "sourceUrl": "https://x.com/thsottiaux/status/2135894450614550969",
           "publishedAt": "2026-12-24T00:24:54.000Z"
+        },
+        {
+          "evidenceId": "post-2114237083652882932-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2114237083652882932",
+          "publishedAt": "2026-10-25T06:06:16.000Z"
+        },
+        {
+          "evidenceId": "post-2109132167112782291-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2109132167112782291",
+          "publishedAt": "2026-10-11T04:01:09.000Z"
         }
       ]
     }
