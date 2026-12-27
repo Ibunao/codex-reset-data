@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2026-12-27T00:01:06.689Z",
-  "dataAsOf": "2026-12-27T00:01:06.689Z",
+  "generatedAt": "2026-12-27T07:00:18.870Z",
+  "dataAsOf": "2026-12-27T07:00:18.870Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -1705,6 +1705,28 @@
           "publishedAt": "2026-12-25T22:49:48.000Z"
         }
       ]
+    },
+    {
+      "eventId": "reset-2026-12-28-a673692",
+      "resetType": "automatic_global",
+      "lifecycle": "scheduled",
+      "verificationStatus": "primary_verified",
+      "revision": 1,
+      "announcementAt": "2026-12-27T01:21:52.000Z",
+      "expectedAt": "2026-12-28T00:00:00.000Z",
+      "lastSupportingEvidenceAt": "2026-12-27T01:21:52.000Z",
+      "targetDay": "2026-12-28",
+      "affectedPlans": [],
+      "evidence": [
+        {
+          "evidenceId": "post-2136995950824673692-automatic_global",
+          "role": "announcement",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995950824673692",
+          "publishedAt": "2026-12-27T01:21:52.000Z"
+        }
+      ]
     }
   ],
   "possibleSignals": [
@@ -2441,6 +2463,32 @@
           "verificationStatus": "unverified",
           "sourceUrl": "https://x.com/thsottiaux/status/2136595292728484104",
           "publishedAt": "2026-12-25T22:49:48.000Z"
+        }
+      ]
+    },
+    {
+      "signalId": "possible-source-2137031908076986797-unknown",
+      "resetType": "unknown",
+      "lifecycle": "possible",
+      "verificationStatus": "unverified",
+      "expiresAt": "2026-12-28T03:44:45.000Z",
+      "lastSupportingEvidenceAt": "2026-12-27T03:44:45.000Z",
+      "evidence": [
+        {
+          "evidenceId": "post-2137031908076986797-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2137031908076986797",
+          "publishedAt": "2026-12-27T03:44:45.000Z"
+        },
+        {
+          "evidenceId": "post-2136995950824673692-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995950824673692",
+          "publishedAt": "2026-12-27T01:21:52.000Z"
         }
       ]
     }
