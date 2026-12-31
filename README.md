@@ -33,7 +33,7 @@ The dataset preserves historical records; it is not limited to the website calen
 
 ## Updates
 
-The existing NextReset pipeline collects and reviews public evidence and publishes the website API. The dataset sync reads **only** `https://nextreset.org/api/v1/events.json`; the MCP server reads the public status and events APIs. Neither scrapes X or reads the private website repository.
+The existing NextReset pipeline collects and reviews public evidence and publishes the website API. The dataset sync reads **only** `https://nextreset.org/api/v1/events.json`; the MCP server reads the public status and events APIs. Neither scrapes X or reads the private website repository. The export retains original post links and narrowly verified, dated NextReset confirmation-document links as separate evidence; it does not fetch evidence text or treat a monitored-account verification as a universal delivery guarantee.
 
 GitHub Actions checks hourly at minute 17 UTC and can also run manually from the Actions tab. Scheduling may be delayed by GitHub. A website update therefore usually appears here on the next hourly run, rather than immediately. The importer commits only when event metadata or possible signals change. It preserves the previous files when fetching or validation fails.
 
