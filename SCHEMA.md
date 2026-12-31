@@ -14,6 +14,27 @@ Source: [NextReset public events API](https://nextreset.org/api/v1/events.json).
 | `events` | Event records, sorted by stable `eventId` |
 | `possibleSignals` | Possible signals sorted by `signalId`; never count these as confirmed events |
 
+## Evidence source contract
+
+Canonical HTTPS X/Twitter status links remain eligible. A narrow first-party
+exception preserves an explicitly verified NextReset confirmation document:
+`https://nextreset.org/codex-reset-YYYYMMDD.txt`, paired with
+`evidenceId = nextreset-YYYYMMDD` and the same UTC date in `publishedAt`
+and stable global event ID. The evidence must be a primary-verified
+confirmation of an automatic/global event and accompanied by the original
+primary-verified Tibo announcement at the recorded announcement time. A confirmed event's `confirmedAt`
+must match this evidence time. A later, separately verified correction or
+cancellation keeps the historical proof and the terminal lifecycle, rather
+than counting it as a confirmation. Reusing a dated proof across records,
+unknown site paths, external hosts, redirect-shaped links, API redirects,
+and mismatched metadata fail validation before either export is written.
+
+This first-party document records NextReset's verification on a monitored
+account, not an OpenAI employee's completion post, an exact reset instant,
+or a guarantee for every account. Both the original Tibo link and the
+site confirmation are retained. The exporter reads only the fixed API
+endpoint, never dereferences the evidence links or exports their contents.
+
 ## Records
 
 Optional fields are omitted in JSON and represented by empty cells in CSV. The CSV has events only and carries no envelope metadata; use the adjacent JSON to identify its snapshot.
