@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2026-12-28T06:20:45.289Z",
-  "dataAsOf": "2026-12-28T06:20:45.289Z",
+  "generatedAt": "2026-12-31T02:30:24.329Z",
+  "dataAsOf": "2026-12-31T02:30:24.329Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -1679,12 +1679,13 @@
     {
       "eventId": "reset-2026-12-26-a200433",
       "resetType": "automatic_global",
-      "lifecycle": "expired_unconfirmed",
+      "lifecycle": "confirmed",
       "verificationStatus": "primary_verified",
-      "revision": 5,
+      "revision": 7,
       "announcementAt": "2026-12-25T19:39:35.000Z",
       "expectedAt": "2026-12-27T00:00:00.000Z",
-      "lastSupportingEvidenceAt": "2026-12-25T22:49:48.000Z",
+      "confirmedAt": "2026-12-27T01:20:30.000Z",
+      "lastSupportingEvidenceAt": "2026-12-27T01:20:37.000Z",
       "targetDay": "2026-12-27",
       "affectedPlans": [],
       "evidence": [
@@ -1703,15 +1704,31 @@
           "verificationStatus": "primary_verified",
           "sourceUrl": "https://x.com/thsottiaux/status/2136595292728484104",
           "publishedAt": "2026-12-25T22:49:48.000Z"
+        },
+        {
+          "evidenceId": "post-2136995607223169235-automatic_global",
+          "role": "confirmation",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995607223169235",
+          "publishedAt": "2026-12-27T01:20:30.000Z"
+        },
+        {
+          "evidenceId": "post-2136995636528726368-automatic_global",
+          "role": "rollout",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995636528726368",
+          "publishedAt": "2026-12-27T01:20:37.000Z"
         }
       ]
     },
     {
       "eventId": "reset-2026-12-28-a673692",
       "resetType": "automatic_global",
-      "lifecycle": "rolling_out",
+      "lifecycle": "expired_unconfirmed",
       "verificationStatus": "primary_verified",
-      "revision": 4,
+      "revision": 5,
       "announcementAt": "2026-12-27T01:21:52.000Z",
       "expectedAt": "2026-12-28T00:00:00.000Z",
       "lastSupportingEvidenceAt": "2026-12-28T00:04:56.000Z",
@@ -1733,6 +1750,65 @@
           "verificationStatus": "primary_verified",
           "sourceUrl": "https://x.com/thsottiaux/status/2137338978378641753",
           "publishedAt": "2026-12-28T00:04:56.000Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reset-2026-12-29-a595054",
+      "resetType": "automatic_global",
+      "lifecycle": "expired_unconfirmed",
+      "verificationStatus": "primary_verified",
+      "revision": 3,
+      "announcementAt": "2026-12-29T00:58:05.000Z",
+      "lastSupportingEvidenceAt": "2026-12-30T01:37:03.000Z",
+      "affectedPlans": [],
+      "evidence": [
+        {
+          "evidenceId": "post-2137714741552595054-automatic_global",
+          "role": "announcement",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2137714741552595054",
+          "publishedAt": "2026-12-29T00:58:05.000Z"
+        },
+        {
+          "evidenceId": "post-2138086935554113935-automatic_global",
+          "role": "rollout",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2138086935554113935",
+          "publishedAt": "2026-12-30T01:37:03.000Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reset-2026-12-29-a720999",
+      "resetType": "automatic_global",
+      "lifecycle": "confirmed",
+      "verificationStatus": "primary_verified",
+      "revision": 3,
+      "announcementAt": "2026-12-28T23:03:48.000Z",
+      "expectedAt": "2026-12-29T00:00:00.000Z",
+      "confirmedAt": "2026-12-29T00:12:00.000Z",
+      "lastSupportingEvidenceAt": "2026-12-29T00:12:00.000Z",
+      "targetDay": "2026-12-29",
+      "affectedPlans": [],
+      "evidence": [
+        {
+          "evidenceId": "post-2137685978311720999-automatic_global",
+          "role": "announcement",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+          "publishedAt": "2026-12-28T23:03:48.000Z"
+        },
+        {
+          "evidenceId": "nextreset-20261229",
+          "role": "confirmation",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://nextreset.org/codex-reset-20261229.txt",
+          "publishedAt": "2026-12-29T00:12:00.000Z"
         }
       ]
     }
@@ -2475,6 +2551,72 @@
       ]
     },
     {
+      "signalId": "possible-source-2136995622184190262-unknown",
+      "resetType": "unknown",
+      "lifecycle": "possible",
+      "verificationStatus": "unverified",
+      "expiresAt": "2026-12-28T01:20:34.000Z",
+      "lastSupportingEvidenceAt": "2026-12-27T01:20:34.000Z",
+      "evidence": [
+        {
+          "evidenceId": "post-2136995622184190262-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995622184190262",
+          "publishedAt": "2026-12-27T01:20:34.000Z"
+        },
+        {
+          "evidenceId": "post-2136713824992731588-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136713824992731588",
+          "publishedAt": "2026-12-26T06:40:48.000Z"
+        },
+        {
+          "evidenceId": "post-2136950463580999714-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136950463580999714",
+          "publishedAt": "2026-12-26T22:21:07.000Z"
+        },
+        {
+          "evidenceId": "post-2136950577896870018-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136950577896870018",
+          "publishedAt": "2026-12-26T22:21:35.000Z"
+        },
+        {
+          "evidenceId": "post-2136951193494839677-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136951193494839677",
+          "publishedAt": "2026-12-26T22:24:01.000Z"
+        },
+        {
+          "evidenceId": "post-2136995593327456383-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995593327456383",
+          "publishedAt": "2026-12-27T01:20:27.000Z"
+        },
+        {
+          "evidenceId": "post-2136995607223169235-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2136995607223169235",
+          "publishedAt": "2026-12-27T01:20:30.000Z"
+        }
+      ]
+    },
+    {
       "signalId": "possible-source-2137031908076986797-unknown",
       "resetType": "unknown",
       "lifecycle": "possible",
@@ -2497,6 +2639,40 @@
           "verificationStatus": "unverified",
           "sourceUrl": "https://x.com/thsottiaux/status/2136995950824673692",
           "publishedAt": "2026-12-27T01:21:52.000Z"
+        }
+      ]
+    },
+    {
+      "signalId": "possible-source-2138064766333804799-unknown",
+      "resetType": "unknown",
+      "lifecycle": "possible",
+      "verificationStatus": "unverified",
+      "expiresAt": "2026-12-31T00:08:58.000Z",
+      "lastSupportingEvidenceAt": "2026-12-30T00:08:58.000Z",
+      "evidence": [
+        {
+          "evidenceId": "post-2138064766333804799-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2138064766333804799",
+          "publishedAt": "2026-12-30T00:08:58.000Z"
+        },
+        {
+          "evidenceId": "post-2137714741552595054-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2137714741552595054",
+          "publishedAt": "2026-12-29T00:58:05.000Z"
+        },
+        {
+          "evidenceId": "post-2137685978311720999-unknown",
+          "role": "signal",
+          "tier": "primary",
+          "verificationStatus": "unverified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+          "publishedAt": "2026-12-28T23:03:48.000Z"
         }
       ]
     }
