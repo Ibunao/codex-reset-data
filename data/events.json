@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "source": "https://nextreset.org/api/v1/events.json",
   "license": "CC-BY-4.0",
-  "generatedAt": "2027-01-01T00:30:49.320Z",
-  "dataAsOf": "2027-01-01T00:30:49.320Z",
+  "generatedAt": "2027-01-01T08:01:04.415Z",
+  "dataAsOf": "2027-01-01T08:01:04.415Z",
   "events": [
     {
       "eventId": "reset-2025-09-17-c994139",
@@ -1815,9 +1815,9 @@
     {
       "eventId": "reset-2026-12-31-a748540",
       "resetType": "automatic_global",
-      "lifecycle": "announced",
+      "lifecycle": "expired_unconfirmed",
       "verificationStatus": "primary_verified",
-      "revision": 1,
+      "revision": 2,
       "announcementAt": "2026-12-31T04:13:28.000Z",
       "lastSupportingEvidenceAt": "2026-12-31T05:36:44.000Z",
       "affectedPlans": [],
@@ -1843,9 +1843,9 @@
     {
       "eventId": "reset-2027-01-01-a452084",
       "resetType": "automatic_global",
-      "lifecycle": "scheduled",
+      "lifecycle": "expired_unconfirmed",
       "verificationStatus": "primary_verified",
-      "revision": 1,
+      "revision": 2,
       "announcementAt": "2026-12-31T22:10:14.000Z",
       "expectedAt": "2027-01-01T01:00:00.000Z",
       "lastSupportingEvidenceAt": "2026-12-31T22:10:14.000Z",
@@ -1859,6 +1859,28 @@
           "verificationStatus": "primary_verified",
           "sourceUrl": "https://x.com/thsottiaux/status/2138759663550452084",
           "publishedAt": "2026-12-31T22:10:14.000Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reset-2027-01-01-c001443",
+      "resetType": "automatic_global",
+      "lifecycle": "confirmed",
+      "verificationStatus": "primary_verified",
+      "revision": 1,
+      "expectedAt": "2027-01-01T01:00:00.000Z",
+      "confirmedAt": "2027-01-01T01:10:43.000Z",
+      "lastSupportingEvidenceAt": "2027-01-01T01:10:43.000Z",
+      "targetDay": "2027-01-01",
+      "affectedPlans": [],
+      "evidence": [
+        {
+          "evidenceId": "post-2138805081932001443-automatic_global",
+          "role": "confirmation",
+          "tier": "primary",
+          "verificationStatus": "primary_verified",
+          "sourceUrl": "https://x.com/thsottiaux/status/2138805081932001443",
+          "publishedAt": "2027-01-01T01:10:43.000Z"
         }
       ]
     }
